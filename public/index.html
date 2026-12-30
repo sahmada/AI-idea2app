@@ -318,6 +318,9 @@
     }
 
     .service-card {
+      display: flex;
+      min-height: 100%;
+      flex-direction: column;
       padding: 28px;
       border: 1px solid var(--line);
       border-radius: 22px;
@@ -346,6 +349,61 @@
       color: var(--muted);
       font-size: .9rem;
       line-height: 1.9;
+    }
+
+    .service-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin: 14px 0 10px;
+      color: var(--plum-dark);
+      font-size: .86rem;
+      font-weight: 700;
+    }
+
+    .service-duration {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .service-price {
+      margin-bottom: 18px;
+      color: var(--ink);
+      font-size: .94rem;
+      font-weight: 700;
+    }
+
+    .service-warning {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 9px;
+      border-radius: 999px;
+      background: #fff1d6;
+      color: #8a5700;
+      font-size: .76rem;
+      font-weight: 700;
+    }
+
+    .service-select {
+      width: 100%;
+      min-height: 46px;
+      margin-top: auto;
+      border: 0;
+      border-radius: 13px;
+      background: var(--plum);
+      color: var(--white);
+      font: inherit;
+      font-size: .9rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background .2s ease, transform .2s ease;
+    }
+
+    .service-select:hover {
+      transform: translateY(-2px);
+      background: var(--plum-dark);
     }
 
     .booking {
@@ -531,18 +589,59 @@
       <div class="service-grid">
         <article class="service-card">
           <span class="service-symbol" aria-hidden="true">✧</span>
-          <h3>مو و زیبایی</h3>
-          <p>از یک تغییر تازه تا رسیدگی همیشگی؛ انتخاب با توست.</p>
+          <h3>رنگ و لایت حرفه‌ای</h3>
+          <div class="service-meta">
+            <span class="service-duration">⏱ ۱۸۰ دقیقه</span>
+            <span class="service-warning">نیاز به تست حساسیت</span>
+          </div>
+          <p class="service-price">۲٬۲۰۰٬۰۰۰ تا ۴٬۸۰۰٬۰۰۰ تومان</p>
+          <button class="service-select" type="button">انتخاب خدمت</button>
         </article>
         <article class="service-card">
           <span class="service-symbol" aria-hidden="true">♡</span>
-          <h3>مراقبت و آرامش</h3>
-          <p>کمی مکث کن و زمانی را فقط به خودت اختصاص بده.</p>
+          <h3>کراتین و احیای مو</h3>
+          <div class="service-meta">
+            <span class="service-duration">⏱ ۱۵۰ دقیقه</span>
+            <span class="service-warning">نیاز به تست حساسیت</span>
+          </div>
+          <p class="service-price">۲٬۵۰۰٬۰۰۰ تا ۵٬۲۰۰٬۰۰۰ تومان</p>
+          <button class="service-select" type="button">انتخاب خدمت</button>
         </article>
         <article class="service-card">
           <span class="service-symbol" aria-hidden="true">✿</span>
-          <h3>زیبایی دست‌ها</h3>
-          <p>جزئیات کوچک، حس خوب بزرگی به روزت می‌دهند.</p>
+          <h3>کاشت و ژلیش ناخن</h3>
+          <div class="service-meta">
+            <span class="service-duration">⏱ ۹۰ دقیقه</span>
+          </div>
+          <p class="service-price">۵۵۰٬۰۰۰ تا ۹۵۰٬۰۰۰ تومان</p>
+          <button class="service-select" type="button">انتخاب خدمت</button>
+        </article>
+        <article class="service-card">
+          <span class="service-symbol" aria-hidden="true">✦</span>
+          <h3>لیفت ابرو و مژه</h3>
+          <div class="service-meta">
+            <span class="service-duration">⏱ ۶۰ دقیقه</span>
+          </div>
+          <p class="service-price">۴۵۰٬۰۰۰ تا ۷۵۰٬۰۰۰ تومان</p>
+          <button class="service-select" type="button">انتخاب خدمت</button>
+        </article>
+        <article class="service-card">
+          <span class="service-symbol" aria-hidden="true">◌</span>
+          <h3>پاکسازی و فیشیال پوست</h3>
+          <div class="service-meta">
+            <span class="service-duration">⏱ ۷۵ دقیقه</span>
+          </div>
+          <p class="service-price">۷۵۰٬۰۰۰ تا ۱٬۳۵۰٬۰۰۰ تومان</p>
+          <button class="service-select" type="button">انتخاب خدمت</button>
+        </article>
+        <article class="service-card">
+          <span class="service-symbol" aria-hidden="true">❀</span>
+          <h3>میکاپ و شینیون</h3>
+          <div class="service-meta">
+            <span class="service-duration">⏱ ۱۲۰ دقیقه</span>
+          </div>
+          <p class="service-price">۱٬۸۰۰٬۰۰۰ تا ۳٬۵۰۰٬۰۰۰ تومان</p>
+          <button class="service-select" type="button">انتخاب خدمت</button>
         </article>
       </div>
     </section>
