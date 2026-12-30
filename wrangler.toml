@@ -1,0 +1,11 @@
+# Cloudflare Pages configuration
+# Docs: https://developers.cloudflare.com/pages/functions/wrangler-configuration/
+
+name = "ai-idea2app"
+compatibility_date = "2024-11-12"
+
+# Static assets live in the public/ directory
+pages_build_output_dir = "public"
+
+# No build step is required (pure static HTML)
+# If you later add a framework, set [build] command here.
