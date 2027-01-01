@@ -28,7 +28,7 @@ app.post('/telegram', async (req, res) => {
 
 // سایت استاتیک: مسیر را با hosting.public در firebase.json یکی کن
 // اگر فایل‌های سایت در پوشه public/ یا dist/ هستند، همان را اینجا بگذار
-app.use(express.static(__dirname));
+app.use(express.static(path.join(__dirname, 'public')));
 
 const port = process.env.PORT || 10000;
 app.listen(port, '0.0.0.0', () => console.log('listening on', port));
